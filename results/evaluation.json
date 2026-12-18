@@ -1,0 +1,132 @@
+{
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "nodes_per_fleet": 32,
+    "fault_rate": 0.35,
+    "faults_injected": 111,
+    "healthy_nodes": 209,
+    "mockup": "DMTF Redfish-Mockup-Server public-rackmount1 (BSD-3-Clause)"
+  },
+  "collect_ms_per_node": 1.2,
+  "levels": {
+    "rollup": {
+      "detected": 45,
+      "recall": 0.4054,
+      "findings": 45,
+      "false_findings": 0,
+      "precision": 1.0,
+      "healthy_nodes_flagged": 0,
+      "recall_by_group": {
+        "hard": 1.0,
+        "silent": 0.0,
+        "subtle": 0.0
+      },
+      "recall_by_fault": {
+        "fan_failed": "12/12",
+        "psu_failed": "9/9",
+        "dimm_failed": "13/13",
+        "cpu_overtemp": "11/11",
+        "bmc_fw_mismatch": "0/6",
+        "bios_mismatch": "0/9",
+        "psu_absent": "0/8",
+        "dimm_missing": "0/12",
+        "sel_critical": "0/9",
+        "heatsink_degraded": "0/10",
+        "fan_wear": "0/4",
+        "psu_rail_drift": "0/8"
+      }
+    },
+    "rules": {
+      "detected": 91,
+      "recall": 0.8198,
+      "findings": 142,
+      "false_findings": 0,
+      "precision": 1.0,
+      "healthy_nodes_flagged": 0,
+      "recall_by_group": {
+        "hard": 1.0,
+        "silent": 1.0,
+        "subtle": 0.0909
+      },
+      "recall_by_fault": {
+        "fan_failed": "12/12",
+        "psu_failed": "9/9",
+        "dimm_failed": "13/13",
+        "cpu_overtemp": "11/11",
+        "bmc_fw_mismatch": "6/6",
+        "bios_mismatch": "9/9",
+        "psu_absent": "8/8",
+        "dimm_missing": "12/12",
+        "sel_critical": "9/9",
+        "heatsink_degraded": "2/10",
+        "fan_wear": "0/4",
+        "psu_rail_drift": "0/8"
+      }
+    },
+    "rules+fleet": {
+      "detected": 106,
+      "recall": 0.955,
+      "findings": 208,
+      "false_findings": 0,
+      "precision": 1.0,
+      "healthy_nodes_flagged": 0,
+      "recall_by_group": {
+        "hard": 1.0,
+        "silent": 1.0,
+        "subtle": 0.7727
+      },
+      "recall_by_fault": {
+        "fan_failed": "12/12",
+        "psu_failed": "9/9",
+        "dimm_failed": "13/13",
+        "cpu_overtemp": "11/11",
+        "bmc_fw_mismatch": "6/6",
+        "bios_mismatch": "9/9",
+        "psu_absent": "8/8",
+        "dimm_missing": "12/12",
+        "sel_critical": "9/9",
+        "heatsink_degraded": "5/10",
+        "fan_wear": "4/4",
+        "psu_rail_drift": "8/8"
+      }
+    },
+    "rules+fleet(raw temps)": {
+      "detected": 103,
+      "recall": 0.9279,
+      "findings": 206,
+      "false_findings": 1,
+      "precision": 0.9951,
+      "healthy_nodes_flagged": 1,
+      "recall_by_group": {
+        "hard": 1.0,
+        "silent": 1.0,
+        "subtle": 0.6364
+      },
+      "recall_by_fault": {
+        "fan_failed": "12/12",
+        "psu_failed": "9/9",
+        "dimm_failed": "13/13",
+        "cpu_overtemp": "11/11",
+        "bmc_fw_mismatch": "6/6",
+        "bios_mismatch": "9/9",
+        "psu_absent": "8/8",
+        "dimm_missing": "12/12",
+        "sel_critical": "9/9",
+        "heatsink_degraded": "2/10",
+        "fan_wear": "4/4",
+        "psu_rail_drift": "8/8"
+      }
+    }
+  }
+}

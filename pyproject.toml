@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "server-bmc-diag-agent"
+version = "0.1.0"
+description = "Redfish/BMC server diagnostics: threshold, population, firmware and event-log checks, fleet outlier detection, and an MCP server for LLM agents"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["requests>=2.32", "mcp>=2.3,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.1", "matplotlib>=3.9"]
+
+[project.scripts]
+bmcdiag = "bmcdiag.cli:main"
+bmcdiag-mcp = "bmcdiag.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
